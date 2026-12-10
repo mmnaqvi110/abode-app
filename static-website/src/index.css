@@ -1,0 +1,18 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Figtree', sans-serif;
+
+  --color-orange: #ff5f05;
+  --color-orange-dark: #e85300;
+  --color-navy: #071231;
+  --color-slate: #2f3857;
+  --color-muted: #646c8a;
+  --color-note: #4a5270;
+  --color-line: #e3e5ec;
+  --color-field: #a9afc3;
+  --color-peach: #fff1e9;
+}
+
+/* Phones and tablets held upright */
+@custom-variant narrow (@media (max-width: 960px) and (orientation: portrait));
