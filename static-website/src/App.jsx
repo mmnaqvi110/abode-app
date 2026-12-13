@@ -3,7 +3,7 @@ import { useState } from 'react'
 const features = [
   {
     title: 'Retain Talent',
-    text: ['A housing benefit that', 'employees actually value.'],
+    text: 'Increase average employee tenure and save tens of thousands of dollars in turnover costs.',
     icon: (
       <>
         <circle cx="17" cy="13" r="6.5" />
@@ -15,7 +15,7 @@ const features = [
   },
   {
     title: 'Unlock Additional Rewards',
-    text: ['Access our apartment operator network', 'to add extra rent rewards.'],
+    text: 'Our in-network apartment operators contribute to employee rent rewards, amplifying the value of your benefit.',
     icon: (
       <>
         <path d="M24 4 45 15 24 26 3 15Z" />
@@ -26,7 +26,7 @@ const features = [
   },
   {
     title: 'Finetune Workforce Planning',
-    text: ['Customize reward amounts and', 'terms to match your workforce goals.'],
+    text: 'Customize reward amounts and payout terms to align with your workforce goals.',
     icon: (
       <>
         <path d="M4 11h23M37 11h7M4 25h6M20 25h24M4 39h23M37 39h7" />
@@ -99,14 +99,15 @@ function App() {
         Aboderi
       </p>
       <p className="mt-40 rounded-[--spacing(14)] bg-peach px-23 py-11 text-[length:--spacing(23.5)] font-semibold text-orange narrow:mt-24 narrow:rounded-[--spacing(10)] narrow:px-16 narrow:py-7 narrow:text-[length:--spacing(15)]">
-        The Next Generation of Employee Benefits
+        A New Frontier for Employee Benefits
       </p>
 
-      <h1 className="mt-26 text-[length:--spacing(85)] leading-[0.94] font-extrabold tracking-[-0.022em] text-navy narrow:mt-18 narrow:text-[length:--spacing(35)]">
-        Rent Rewards drive
-        <span className="block text-[1.1em] text-orange">
+      <h1 className="mt-26 text-[length:--spacing(66)] leading-[1.02] font-extrabold tracking-[-0.022em] text-navy narrow:mt-18 narrow:text-[length:--spacing(29)]">
+        Give your employees <br className="hidden narrow:inline" />
+        what they really need:
+        <span className="block text-[1.4em] text-orange">
           <em className="relative inline-block">
-            real
+            Rent
             <svg
               className="absolute -bottom-[0.1em] -left-[0.05em] h-[0.15em] w-[105%] fill-none stroke-orange stroke-6"
               strokeLinecap="round"
@@ -117,16 +118,14 @@ function App() {
               <path d="M5 10C55 4 120 3 175 7" />
             </svg>
           </em>{' '}
-          retention.
+          help.
         </span>
       </h1>
 
       <p className="mt-34 text-[length:--spacing(30)] leading-[1.18] narrow:mt-22 narrow:max-w-340 narrow:text-[length:--spacing(17)] narrow:leading-[1.4]">
-        With 1–10% cashback on rent, companies can now turn{' '}
+        Offer contributions of 1–10% toward employees’ rent at tenure milestones—and{' '}
         <br className="narrow:hidden" />
-        their employees’ biggest expense into a benefit{' '}
-        <br className="narrow:hidden" />
-        worth staying for.
+        deliver the most meaningful addition to compensation since the salary.
       </p>
 
       <form
@@ -176,11 +175,11 @@ function App() {
         {messages[status]}
       </p>
 
-      <ul className="mt-64 flex text-left narrow:mt-32 narrow:w-335 narrow:flex-col narrow:gap-18">
+      <ul className="mt-64 flex w-1600 max-w-full text-left narrow:mt-32 narrow:w-335 narrow:flex-col narrow:gap-18">
         {features.map((feature) => (
           <li
             key={feature.title}
-            className="flex items-center gap-26 border-line pr-26 pl-42 not-first:border-l narrow:gap-16 narrow:px-0 narrow:not-first:border-l-0"
+            className="flex flex-1 items-center gap-26 border-line pr-26 pl-42 not-first:border-l narrow:gap-16 narrow:px-0 narrow:not-first:border-l-0"
           >
             <span className="grid h-82 w-85 flex-none place-items-center rounded-[--spacing(14)] bg-peach narrow:size-56 narrow:rounded-[--spacing(10)]">
               <svg
@@ -193,13 +192,12 @@ function App() {
                 {feature.icon}
               </svg>
             </span>
-            <div>
+            <div className="min-w-0 flex-1">
               <h2 className="text-[length:--spacing(25)] leading-[1.3] font-extrabold tracking-[-0.015em] text-navy narrow:text-[length:--spacing(17)]">
                 {feature.title}
               </h2>
               <p className="text-[length:--spacing(18.5)] leading-[1.28] narrow:text-[length:--spacing(13)]">
-                {feature.text[0]} <br className="narrow:hidden" />
-                {feature.text[1]}
+                {feature.text}
               </p>
             </div>
           </li>
@@ -207,7 +205,7 @@ function App() {
       </ul>
 
       <footer className="absolute inset-x-0 bottom-16 text-[length:--spacing(17)] text-note narrow:bottom-12 narrow:text-[length:--spacing(12)]">
-        © 2026 Aboderi. Made in San Francisco.
+        © 2026 Aboderi, Inc. Made in San Francisco.
       </footer>
 
       <svg
